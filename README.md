@@ -24,7 +24,6 @@ The goal of this project is to extract meaningful insights from raw data and pre
   * Purchase details
   * Ratings and preferences
 
-*(You can replace this with your actual dataset source or link if available.)*
 
 ---
 
