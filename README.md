@@ -135,7 +135,7 @@ Customer insights
 Used filters and slicers for dynamic analysis
 
 📸 Add your dashboard screenshot:
-#Power BI Deshboard.png
+https://github.com/sanjeevkushwaha78/Customer_Shopping_Analysis/blob/main/Power%20BI%20Deshboard.png
 
 ### 5. View Presentation
 
