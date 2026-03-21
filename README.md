@@ -111,13 +111,9 @@ git clone https://github.com/sanjeevkushwaha78/Customer_Shopping_Analysis.git
 cd Customer_Shopping_Analysis
 ```
 
-### 2. Install Required Libraries
 
-```bash
-pip install pandas numpy matplotlib seaborn
-```
 
-### 3. Run Python Scripts
+### 2. Run Python Scripts
 
 * Open Jupyter Notebook or Python file
 * Execute step-by-step:
@@ -126,12 +122,12 @@ pip install pandas numpy matplotlib seaborn
   * Cleaning
   * EDA
 
-### 4. Run SQL Queries
+### 3. Run SQL Queries
 
 * Import dataset into MS SQL Server
 * Execute provided SQL scripts
 
-5. Power BI Dashboard
+4. Power BI Dashboard
 Built an interactive dashboard with:
 Sales trends
 Category performance
@@ -139,9 +135,9 @@ Customer insights
 Used filters and slicers for dynamic analysis
 
 📸 Add your dashboard screenshot:
-Power BI Deshboard.png
+#Power BI Deshboard.png
 
-### 6. View Presentation
+### 5. View Presentation
 
 * Open Gamma presentation link/file
 
