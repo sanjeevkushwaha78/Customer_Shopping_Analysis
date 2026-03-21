@@ -103,12 +103,10 @@ The goal of this project is to extract meaningful insights from raw data and pre
 
 ## ▶️ How to Run the Project
 
-```
 Project Execution Guide
 
 Follow the steps below to understand and run the complete project:
 
-```bash
 git clone https://github.com/sanjeevkushwaha78/Customer_Shopping_Analysis.git
 cd Customer_Shopping_Analysis
 
