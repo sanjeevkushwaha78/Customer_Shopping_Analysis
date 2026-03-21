@@ -107,8 +107,8 @@ The goal of this project is to extract meaningful insights from raw data and pre
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/sanjeevkushwaha78/Customer_Shopping_Analysis.git
+cd Customer_Shopping_Analysis
 ```
 
 ### 2. Install Required Libraries
@@ -131,10 +131,15 @@ pip install pandas numpy matplotlib seaborn
 * Import dataset into MS SQL Server
 * Execute provided SQL scripts
 
-### 5. Open Power BI Dashboard
+5. Power BI Dashboard
+Built an interactive dashboard with:
+Sales trends
+Category performance
+Customer insights
+Used filters and slicers for dynamic analysis
 
-* Load `.pbix` file in Power BI Desktop
-* Refresh data if needed
+📸 Add your dashboard screenshot:
+Power BI Deshboard.png
 
 ### 6. View Presentation
 
@@ -154,10 +159,3 @@ This project showcases practical skills in data cleaning, analysis, SQL querying
 B.Tech (Computer Science & Applications)
 Skills: Python | SQL | Power BI | Data Analysis
 
----
-
-If you want, I can also:
-
-* Customize this README for **GitHub with badges & visuals**
-* Add your **actual dataset link and screenshots**
-* Improve it for **placements or internships** 🚀
