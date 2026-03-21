@@ -103,50 +103,76 @@ The goal of this project is to extract meaningful insights from raw data and pre
 
 ## ▶️ How to Run the Project
 
-### 1. Clone the Repository
+```
+Project Execution Guide
+
+Follow the steps below to understand and run the complete project:
 
 ```bash
 git clone https://github.com/sanjeevkushwaha78/Customer_Shopping_Analysis.git
 cd Customer_Shopping_Analysis
-```
 
+🔹 1. Open Python Notebook
 
+Open the file:
+📄 Customer_Behavior_Analysis.ipynb
 
-### 2. Run Python Scripts
+This notebook includes:
 
-* Open Jupyter Notebook or Python file
-* Execute step-by-step:
+Data Import
+Data Exploration
+Data Cleaning
+Database Connection Setup
 
-  * Data loading
-  * Cleaning
-  * EDA
+🔹 2. Load Data into SQL Database
+Create a database in your preferred system:
+MS SQL Server / MySQL / PostgreSQL
+Use Python (via libraries like pyodbc or sqlalchemy) to connect
 
-### 3. Run SQL Queries
+Steps performed in notebook:
 
-* Import dataset into MS SQL Server
-* Execute provided SQL scripts
+Establish database connection
+Create tables
+Load cleaned dataset into SQL database
 
-4. Power BI Dashboard
-Built an interactive dashboard with:
-Sales trends
-Category performance
-Customer insights
-Used filters and slicers for dynamic analysis
+🔹 3. Run SQL Queries
 
-📸 Add your dashboard screenshot:
-https://github.com/sanjeevkushwaha78/Customer_Shopping_Analysis/blob/main/Power%20BI%20Deshboard.png
+Open the file:
+📄 customer_behavior_sql_queries.sql
 
-### 5. View Presentation
+Execute queries in SQL Server
+Solve business problems such as:
+Top-selling products
+Category-wise analysis
+Customer behavior insights
+Ranking using window functions
 
-* Open Gamma presentation link/file
+🔹 4. Connect SQL to Power BI
+Open Power BI Desktop
+Connect to your SQL database
+Import required tables
 
----
+🔹 5. Open Dashboard
 
-## 📎 Conclusion
+Open the file:
+📄 customer_Shopping_behavior_dashboard.pbix
 
-This project showcases practical skills in data cleaning, analysis, SQL querying, and data visualization. It reflects the ability to convert raw data into meaningful insights and present them effectively.
+View interactive dashboard
+Use filters and slicers to explore insights
 
----
+🔹 6. Reporting & Presentation
+Create a detailed project report summarizing findings
+Build a presentation deck using Gamma AI to showcase:
+Problem statement
+Analysis process
+Key insights
+Business recommendations
+
+📌 Summary
+
+This project follows a complete pipeline:
+Python → SQL → Power BI → Report → Presentation
+
 
 ## 🙋‍♂️ Author
 
